@@ -1,3 +1,3 @@
 Welcome to the nertivia4py wiki!  
 View the documentation on Read the Docs.  
-LINK HERE
+https://nertivia4py.readthedocs.io/
