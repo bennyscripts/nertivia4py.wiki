@@ -1,1 +1,1 @@
-https://nertivia4py.ilybenny.repl.co/docs/
+https://nertivia4py.benny.fun/docs/
